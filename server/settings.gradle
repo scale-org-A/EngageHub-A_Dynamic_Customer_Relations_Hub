@@ -1,0 +1,3 @@
+rootProject.name = 'server'
+
+include 'appointment-service', 'authentication-service', 'customer-service', 'payment-service', 'review-service', 'business-service', 'service-discovery'
